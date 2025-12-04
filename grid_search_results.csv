@@ -1,0 +1,91 @@
+Strategy,Lookback,Rebalance,Risk_Level,Gamma,Total_Return_%,Max_Drawdown_%,Volatility_%,Sharpe_Ratio,Num_Trades
+Pure Momentum,1_Month,Weekly,Defensive,10.0,67.64,-22.62,21.31,0.941,147
+Pure Momentum,1_Month,Weekly,Conservative,5.0,91.94,-22.48,25.15,1.018,147
+Pure Momentum,1_Month,Weekly,Balanced,2.0,95.02,-25.76,28.15,0.957,147
+Pure Momentum,1_Month,Weekly,Growth,0.5,81.63,-35.37,29.5,0.843,147
+Pure Momentum,1_Month,Weekly,Aggressive,0.1,65.52,-36.93,30.12,0.726,147
+Pure Momentum,1_Month,Monthly,Defensive,10.0,19.66,-21.85,19.79,0.411,35
+Pure Momentum,1_Month,Monthly,Conservative,5.0,23.14,-22.62,23.41,0.423,35
+Pure Momentum,1_Month,Monthly,Balanced,2.0,27.42,-23.62,26.19,0.449,35
+Pure Momentum,1_Month,Monthly,Growth,0.5,9.47,-30.11,28.21,0.251,35
+Pure Momentum,1_Month,Monthly,Aggressive,0.1,15.74,-30.1,28.27,0.319,35
+Pure Momentum,3_Months,Weekly,Defensive,10.0,49.27,-16.18,17.26,0.933,139
+Pure Momentum,3_Months,Weekly,Conservative,5.0,59.3,-23.21,21.73,0.89,139
+Pure Momentum,3_Months,Weekly,Balanced,2.0,49.91,-28.63,26.64,0.688,139
+Pure Momentum,3_Months,Weekly,Growth,0.5,39.66,-36.7,29.62,0.56,139
+Pure Momentum,3_Months,Weekly,Aggressive,0.1,50.49,-39.75,30.29,0.644,139
+Pure Momentum,3_Months,Monthly,Defensive,10.0,36.77,-20.03,17.88,0.728,33
+Pure Momentum,3_Months,Monthly,Conservative,5.0,27.97,-30.07,22.43,0.513,33
+Pure Momentum,3_Months,Monthly,Balanced,2.0,3.65,-47.84,27.29,0.185,33
+Pure Momentum,3_Months,Monthly,Growth,0.5,8.61,-50.05,29.07,0.25,33
+Pure Momentum,3_Months,Monthly,Aggressive,0.1,2.53,-50.05,29.73,0.18,33
+Pure Momentum,6_Months,Weekly,Defensive,10.0,67.61,-11.07,15.45,1.419,126
+Pure Momentum,6_Months,Weekly,Conservative,5.0,70.07,-16.43,19.16,1.208,126
+Pure Momentum,6_Months,Weekly,Balanced,2.0,70.5,-26.89,24.24,1.005,126
+Pure Momentum,6_Months,Weekly,Growth,0.5,28.98,-43.0,28.85,0.498,126
+Pure Momentum,6_Months,Weekly,Aggressive,0.1,40.79,-42.68,30.08,0.607,126
+Pure Momentum,6_Months,Monthly,Defensive,10.0,33.28,-17.98,16.52,0.781,30
+Pure Momentum,6_Months,Monthly,Conservative,5.0,29.8,-27.21,20.84,0.607,30
+Pure Momentum,6_Months,Monthly,Balanced,2.0,26.01,-38.4,26.16,0.486,30
+Pure Momentum,6_Months,Monthly,Growth,0.5,9.62,-47.07,28.49,0.272,30
+Pure Momentum,6_Months,Monthly,Aggressive,0.1,6.23,-49.45,29.76,0.231,30
+Low Volatility Core,1_Month,Weekly,Defensive,10.0,1.01,-26.58,15.07,0.099,147
+Low Volatility Core,1_Month,Weekly,Conservative,5.0,-1.68,-26.8,16.12,0.045,147
+Low Volatility Core,1_Month,Weekly,Balanced,2.0,-3.41,-27.94,16.59,0.012,147
+Low Volatility Core,1_Month,Weekly,Growth,0.5,-5.82,-30.05,16.74,-0.039,147
+Low Volatility Core,1_Month,Weekly,Aggressive,0.1,-4.36,-30.35,16.79,-0.007,147
+Low Volatility Core,1_Month,Monthly,Defensive,10.0,53.14,-12.38,13.38,1.162,35
+Low Volatility Core,1_Month,Monthly,Conservative,5.0,68.29,-11.79,13.82,1.364,35
+Low Volatility Core,1_Month,Monthly,Balanced,2.0,80.3,-11.07,14.58,1.463,35
+Low Volatility Core,1_Month,Monthly,Growth,0.5,77.99,-11.92,14.73,1.42,35
+Low Volatility Core,1_Month,Monthly,Aggressive,0.1,70.34,-13.53,15.02,1.295,35
+Low Volatility Core,3_Months,Weekly,Defensive,10.0,28.57,-10.72,12.52,0.795,139
+Low Volatility Core,3_Months,Weekly,Conservative,5.0,26.65,-11.41,13.87,0.69,139
+Low Volatility Core,3_Months,Weekly,Balanced,2.0,30.1,-11.28,14.59,0.73,139
+Low Volatility Core,3_Months,Weekly,Growth,0.5,31.0,-11.27,15.02,0.73,139
+Low Volatility Core,3_Months,Weekly,Aggressive,0.1,31.58,-11.27,15.19,0.735,139
+Low Volatility Core,3_Months,Monthly,Defensive,10.0,28.54,-14.34,13.24,0.758,33
+Low Volatility Core,3_Months,Monthly,Conservative,5.0,36.34,-15.1,14.43,0.855,33
+Low Volatility Core,3_Months,Monthly,Balanced,2.0,31.01,-15.71,14.87,0.736,33
+Low Volatility Core,3_Months,Monthly,Growth,0.5,23.48,-17.74,15.04,0.586,33
+Low Volatility Core,3_Months,Monthly,Aggressive,0.1,22.85,-18.22,15.05,0.574,33
+Low Volatility Core,6_Months,Weekly,Defensive,10.0,31.99,-9.31,10.86,1.08,126
+Low Volatility Core,6_Months,Weekly,Conservative,5.0,43.91,-11.25,13.68,1.137,126
+Low Volatility Core,6_Months,Weekly,Balanced,2.0,39.61,-16.32,15.4,0.947,126
+Low Volatility Core,6_Months,Weekly,Growth,0.5,46.67,-15.1,15.81,1.051,126
+Low Volatility Core,6_Months,Weekly,Aggressive,0.1,46.57,-15.1,15.87,1.046,126
+Low Volatility Core,6_Months,Monthly,Defensive,10.0,32.5,-12.94,11.43,1.045,30
+Low Volatility Core,6_Months,Monthly,Conservative,5.0,43.73,-14.67,14.21,1.096,30
+Low Volatility Core,6_Months,Monthly,Balanced,2.0,45.18,-20.01,15.44,1.046,30
+Low Volatility Core,6_Months,Monthly,Growth,0.5,44.96,-22.72,16.16,1.003,30
+Low Volatility Core,6_Months,Monthly,Aggressive,0.1,45.63,-22.63,16.2,1.012,30
+Core Diversified,1_Month,Weekly,Defensive,10.0,65.75,-22.27,21.32,0.922,147
+Core Diversified,1_Month,Weekly,Conservative,5.0,91.28,-22.44,25.15,1.013,147
+Core Diversified,1_Month,Weekly,Balanced,2.0,95.02,-25.76,28.15,0.957,147
+Core Diversified,1_Month,Weekly,Growth,0.5,81.63,-35.37,29.5,0.843,147
+Core Diversified,1_Month,Weekly,Aggressive,0.1,65.51,-36.93,30.12,0.726,147
+Core Diversified,1_Month,Monthly,Defensive,10.0,19.25,-21.85,19.75,0.405,35
+Core Diversified,1_Month,Monthly,Conservative,5.0,23.14,-22.62,23.41,0.423,35
+Core Diversified,1_Month,Monthly,Balanced,2.0,27.42,-23.62,26.19,0.449,35
+Core Diversified,1_Month,Monthly,Growth,0.5,9.47,-30.11,28.21,0.251,35
+Core Diversified,1_Month,Monthly,Aggressive,0.1,15.74,-30.1,28.27,0.319,35
+Core Diversified,3_Months,Weekly,Defensive,10.0,48.61,-16.19,17.19,0.927,139
+Core Diversified,3_Months,Weekly,Conservative,5.0,59.24,-23.21,21.71,0.89,139
+Core Diversified,3_Months,Weekly,Balanced,2.0,49.16,-28.63,26.62,0.681,139
+Core Diversified,3_Months,Weekly,Growth,0.5,39.66,-36.7,29.62,0.56,139
+Core Diversified,3_Months,Weekly,Aggressive,0.1,50.49,-39.75,30.29,0.644,139
+Core Diversified,3_Months,Monthly,Defensive,10.0,34.32,-20.97,17.88,0.691,33
+Core Diversified,3_Months,Monthly,Conservative,5.0,29.06,-30.07,22.46,0.527,33
+Core Diversified,3_Months,Monthly,Balanced,2.0,3.65,-47.84,27.29,0.185,33
+Core Diversified,3_Months,Monthly,Growth,0.5,8.61,-50.05,29.07,0.25,33
+Core Diversified,3_Months,Monthly,Aggressive,0.1,2.53,-50.05,29.73,0.18,33
+Core Diversified,6_Months,Weekly,Defensive,10.0,64.91,-11.43,15.12,1.404,126
+Core Diversified,6_Months,Weekly,Conservative,5.0,70.3,-16.42,19.14,1.212,126
+Core Diversified,6_Months,Weekly,Balanced,2.0,70.5,-26.89,24.24,1.005,126
+Core Diversified,6_Months,Weekly,Growth,0.5,28.98,-43.0,28.85,0.498,126
+Core Diversified,6_Months,Weekly,Aggressive,0.1,40.79,-42.68,30.08,0.607,126
+Core Diversified,6_Months,Monthly,Defensive,10.0,36.07,-16.93,16.13,0.847,30
+Core Diversified,6_Months,Monthly,Conservative,5.0,30.89,-27.16,20.84,0.623,30
+Core Diversified,6_Months,Monthly,Balanced,2.0,26.01,-38.4,26.16,0.486,30
+Core Diversified,6_Months,Monthly,Growth,0.5,9.62,-47.07,28.49,0.272,30
+Core Diversified,6_Months,Monthly,Aggressive,0.1,6.23,-49.45,29.76,0.231,30
